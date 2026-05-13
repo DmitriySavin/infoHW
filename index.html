@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>День пам’яті та перемоги над нацизмом</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b1220;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        /* NAV */
+        .nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 15, 30, 0.75);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 12px;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            font-size: 14px;
+            padding: 6px 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* HERO */
+        .hero {
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            background: url('https://images.unsplash.com/photo-1520975928316-7c3c2d9a1d2c?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat;
+            position: relative;
+            border-bottom: 5px solid rgba(255, 255, 255, 0.08);
+        }
+        .hero-content {
+            position: relative;
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.85;
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 25px;
+            border-left: 4px solid #3b82f6;
+            padding-left: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 22px;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .quote {
+            text-align: center;
+            font-size: 22px;
+            font-style: italic;
+            opacity: 0.9;
+            margin: 90px 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.6;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* spacing fix for fixed nav */
+        .spacer {
+            height: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="nav">
+        <a href="#home">Головна</a>
+        <a href="#info">Інформація</a>
+        <a href="#history">Історія</a>
+        <a href="#memory">Пам’ять</a>
+    </div>
+
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>День пам’яті та перемоги над нацизмом</h1>
+            <p>Ми вшановуємо мільйони людей, чиє життя забрала Друга світова війна</p>
+        </div>
+    </div>
+
+    <section id="info">
+        <h2>Загальна інформація</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Суть</h3>
+                <p>День присвячений пам’яті жертв Другої світової війни та перемозі над нацизмом.</p>
+            </div>
+            <div class="card">
+                <h3>Дата</h3>
+                <p>8 травня — день пам’яті та примирення в багатьох країнах Європи.</p>
+            </div>
+            <div class="card">
+                <h3>Значення</h3>
+                <p>Нагадує про ціну миру та важливість недопущення війни.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="history">
+        <h2>Історія</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>1939–1945</h3>
+                <p>Друга світова війна стала наймасштабнішим конфліктом в історії людства.</p>
+            </div>
+            <div class="card">
+                <h3>Втрати</h3>
+                <p>Понад 70 мільйонів загиблих по всьому світу.</p>
+            </div>
+            <div class="card">
+                <h3>Україна</h3>
+                <p>Одна з найбільш постраждалих територій Європи.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="quote">
+        “Пам’ять — це відповідальність перед майбутнім.”
+    </div>
+
+    <section id="memory">
+        <h2>Вшанування пам’яті</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Хвилина мовчання</h3>
+                <p>Щорічна традиція вшанування загиблих.</p>
+            </div>
+            <div class="card">
+                <h3>Меморіали</h3>
+                <p>Люди несуть квіти до пам’ятників і місць пам’яті.</p>
+            </div>
+            <div class="card">
+                <h3>Освіта</h3>
+                <p>Вивчення історії для запобігання повторенню трагедій.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Ми пам’ятаємо. Ми не забуваємо.
+    </footer>
+
+</body>
+
+</html>
